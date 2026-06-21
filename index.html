@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission Log — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="starfield" id="starfield"></div>
+
+<section class="hero">
+  <div class="eyebrow">GCTL · Mission Control</div>
+  <h1>My Build Log</h1>
+  <p>Scroll to launch the rocket through every project — each stop is something shipped, not just shown.</p>
+  <div class="scroll-cue">scroll ↓</div>
+</section>
+
+<section class="mission">
+  <svg class="path-svg" id="pathSvg">
+    <defs>
+      <linearGradient id="flameGrad" x1="1" y1="0" x2="0" y2="0">
+        <stop offset="0%" stop-color="#fff3c4"/>
+        <stop offset="100%" stop-color="var(--flame)" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path class="path-trail" id="pathTrail" d=""/>
+    <g id="rocket">
+      <polygon points="-14,-6 8,-6 22,0 8,6 -14,6" fill="#dbe6ff"/>
+      <circle cx="2" cy="0" r="4" fill="#0b1330" stroke="#6fe3ff" stroke-width="1.5"/>
+      <polygon points="-14,-6 -22,-12 -10,-6" fill="#6fe3ff"/>
+      <polygon points="-14,6 -22,12 -10,6" fill="#6fe3ff"/>
+      <polygon class="flame" points="-14,-4 -32,0 -14,4" fill="url(#flameGrad)"/>
+    </g>
+  </svg>
+
+  <div class="cards">
+
+    <article class="card left">
+      <div class="index">01 · Restaurant POS</div>
+      <h3>GCTL Restaurant System</h3>
+      <p>ASP.NET Core MVC + SignalR POS with real-time Kitchen Display, split billing, and a two-phase stock reservation engine.</p>
+      <span class="tag">.NET · SignalR · EF Core</span>
+    </article>
+
+    <article class="card right">
+      <div class="index">02 · HRM Suite</div>
+      <h3>Attendance & Leave Manager</h3>
+      <p>Anniversary-based leave cycles, OT reporting, and a rewritten attendance engine free of duplicate-record bugs.</p>
+      <span class="tag">ASP.NET MVC</span>
+    </article>
+
+    <article class="card left">
+      <div class="index">03 · Billing</div>
+      <h3>Invoice & Billing Engine</h3>
+      <p>Multi-rate service line items and an EF Core checker that mirrors SQL CTEs to avoid row fan-out across jobs.</p>
+      <span class="tag">EF Core · LINQ</span>
+    </article>
+
+    <article class="card right">
+      <div class="index">04 · Mess App</div>
+      <h3>Smart Mess Management</h3>
+      <p>Meal tracking, bazar entry with receipts, weekly quota grids, and monthly financial overviews for shared households.</p>
+      <span class="tag">Next.js · Supabase</span>
+    </article>
+
+    <article class="card left">
+      <div class="index">05 · Community</div>
+      <h3>Saidpur Somity Portal</h3>
+      <p>Bilingual EN/BN community site backed by a 23-table Supabase schema with a custom admin CRUD panel.</p>
+      <span class="tag">Next.js · Supabase</span>
+    </article>
+
+    <article class="card right">
+      <div class="index">06 · AI Bot</div>
+      <h3>Restaurant Staff Assistant</h3>
+      <p>Multi-step verification chatbot across Web and Telegram, with a token-saving FAQ → KB → LLM fallback chain.</p>
+      <span class="tag">Groq · Chatbot</span>
+    </article>
+
+    <article class="card left">
+      <div class="index">07 · Portfolio</div>
+      <h3>Personal Site</h3>
+      <p>Next.js portfolio with a Supabase-powered education timeline, image storage migration, and full SEO setup.</p>
+      <span class="tag">Next.js · SEO</span>
+    </article>
+
+  </div>
+</section>
+
+<footer>Built with .NET energy, deployed into orbit 🚀</footer>
+
+<script src="script2.js"></script>
+</body>
+</html>
